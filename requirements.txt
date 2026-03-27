@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+networkx
+python-louvain
+scikit-learn
+torch
+transformers
